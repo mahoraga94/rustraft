@@ -1,0 +1,9 @@
+[package]
+name = "rustraft"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gl = "0.14"
+glfw = { version = "0.63", default-features = false, features = ["x11", "dynamic-link"] }
+osmpbf = "0.3.8"
